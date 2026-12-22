@@ -12,8 +12,8 @@
 ![The Open Sales Engineering landing page: the headline "Less busywork. More fieldwork." next to a sunflower field-kit card](docs/images/website.png)
 
 The landing page for [Open Sales Engineering](https://github.com/open-sales-engineering),
-the Synctune branch that builds open-source tools for pre-sales and post-sales
-teams. It introduces the organization and spotlights
+the Synctune branch that builds open-source tools for pre-sales, post-sales, customer success, product and other
+customer-facing teams. It introduces the organization and spotlights
 [Open Field Engineer](https://github.com/open-sales-engineering/open-field-engineer).
 
 The whole site is one HTML file, one stylesheet and local assets. There is no
