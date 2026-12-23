@@ -5,6 +5,7 @@ on:
     branches: [main]
     paths:
       - "index.html"
+      - "privacy.html"
       - "styles.css"
       - "assets/**"
       - ".github/workflows/pages.yml"
@@ -12,6 +13,7 @@ on:
     branches: [main]
     paths:
       - "index.html"
+      - "privacy.html"
       - "styles.css"
       - "assets/**"
       - ".github/workflows/pages.yml"
@@ -40,7 +42,7 @@ jobs:
         shell: bash
         run: |
           mkdir -p "$RUNNER_TEMP/pages"
-          cp -- index.html styles.css "$RUNNER_TEMP/pages/"
+          cp -- index.html privacy.html styles.css "$RUNNER_TEMP/pages/"
           cp -R -- assets "$RUNNER_TEMP/pages/"
 
       - name: Upload Pages artifact
